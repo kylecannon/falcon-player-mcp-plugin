@@ -2,7 +2,7 @@
 
 The plugin runs fpp-mcp on the player itself. Any computer on your network with an AI app that supports MCP over HTTP can then use it, with nothing else installed on that computer.
 
-> **Not yet proven on a Raspberry Pi.** Installing, updating, using and removing it have been tested with FPP 10.4 on a virtual 64-bit Debian 13 computer, from a local copy of this repository. Downloading it from GitHub hasn't been tried, and on a real Pi only an early version has run. Try it when no show depends on it. See [what has been tested](coverage.md#what-has-been-tested).
+> **Not yet proven on a Raspberry Pi.** Installing, updating, using and removing it have been tested with FPP 10.4 on a virtual 64-bit Debian 13 computer. On a real Pi, only an early version has run. Try it when no show depends on it. See [what has been tested](coverage.md#what-has-been-tested).
 
 ## Which one to use
 
