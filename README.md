@@ -30,7 +30,7 @@ This is an independent project. It is not made or supported by the FPP or xLight
 ### 1. Install
 
 ```bash
-uv tool install git+https://github.com/kylecannon/alcon-player-mcp-plugin
+uv tool install git+https://github.com/kylecannon/falcon-player-mcp-plugin
 ```
 
 Find out where the program went. You need this path in the next step:
@@ -186,7 +186,7 @@ You can also name another player in a request: "check the player at 192.168.1.51
 To get the newest version:
 
 ```bash
-uv tool install --reinstall git+https://github.com/kylecannon/alcon-player-mcp-plugin
+uv tool install --reinstall git+https://github.com/kylecannon/falcon-player-mcp-plugin
 ```
 
 To remove it, take the `fpp` entry out of your app's MCP settings, then run:

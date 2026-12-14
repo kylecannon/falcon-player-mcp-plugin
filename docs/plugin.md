@@ -27,7 +27,7 @@ The plugin uses about 45 MB of disk. It uses 55 to 80 MB of memory: the first wa
 
 1. In FPP's settings, under UI, set **User Interface Level** to **Developer**. Below that level, FPP doesn't accept a plugin's address. Note what it was, so you can set it back afterwards.
 2. Open the **Plugin Manager**.
-3. Paste `https://github.com/kylecannon/alcon-player-mcp-plugin` into the search box.
+3. Paste `https://github.com/kylecannon/falcon-player-mcp-plugin` into the search box.
 4. Find **FPP MCP**, marked "Manual URL", and install it.
 5. FPP shows a red warning: a plugin installed by its address runs its code as root, with full access to the player, and FPP recommends this only for developers. That is true of this plugin too, because it isn't in FPP's reviewed list. Go on with **Install anyway** only if you trust this repository.
 
@@ -36,7 +36,7 @@ The plugin's scripts run as root while it is installed, updated, started, stoppe
 **Or over SSH**, signed in as `fpp`:
 
 ```bash
-/opt/fpp/scripts/install_plugin fpp-mcp https://github.com/kylecannon/alcon-player-mcp-plugin.git main
+/opt/fpp/scripts/install_plugin fpp-mcp https://github.com/kylecannon/falcon-player-mcp-plugin.git main
 ```
 
 Over SSH, the name must be exactly `fpp-mcp`. Either way, it downloads its Python packages into its own folder and leaves the player's own Python alone. It ends by saying the server is starting. FPP doesn't need a restart.
