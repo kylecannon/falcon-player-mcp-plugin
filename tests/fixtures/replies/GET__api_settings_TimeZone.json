@@ -1,0 +1,19 @@
+{
+  "name": "TimeZone",
+  "description": "Time Zone",
+  "gatherStats": true,
+  "tip": "The Time Zone is used to set the local time zone of this FPP instance.",
+  "restart": 2,
+  "default": "Europe/London",
+  "type": "select",
+  "optionsURL": "api/settings/TimeZone/options",
+  "platforms": [
+    "!MacOS"
+  ],
+  "value": "America/New_York",
+  "options": [
+    "America/Chicago",
+    "America/New_York",
+    "Europe/London"
+  ]
+}

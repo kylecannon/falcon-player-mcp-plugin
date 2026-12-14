@@ -1,0 +1,24 @@
+{
+  "status": "ok",
+  "files": [
+    {
+      "name": "Carol of the Bells.fseq",
+      "mtime": "12/09/26  07:47 PM",
+      "sizeBytes": 12345678,
+      "sizeHuman": "11.77MB"
+    },
+    {
+      "name": "Grand Finale.fseq",
+      "mtime": "12/10/26  11:05 AM",
+      "sizeBytes": 9000000,
+      "sizeHuman": "8.58MB"
+    },
+    {
+      "name": "old",
+      "mtime": "11/01/26  09:00 AM",
+      "sizeBytes": 0,
+      "sizeHuman": "Directory",
+      "isDirectory": true
+    }
+  ]
+}

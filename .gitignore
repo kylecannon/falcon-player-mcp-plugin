@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+# The installed plugin's packages and process id: ignored so FPP's update (git clean -fd) keeps them
+/lib/
+/lib.new/
+/server.pid

@@ -1,0 +1,14 @@
+{
+  "Name": "Grand Finale.fseq",
+  "Version": "2.0",
+  "ID": "1553194098754909",
+  "StepTime": 50,
+  "NumFrames": 5400,
+  "MaxChannel": 7700,
+  "ChannelCount": 7700,
+  "variableHeaders": {
+    "mf": "Grand Finale.mp3"
+  },
+  "CompressionType": 1,
+  "CompressionTypeString": "zstd"
+}

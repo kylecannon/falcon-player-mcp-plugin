@@ -1,0 +1,46 @@
+{
+    "repoName": "fpp-mcp",
+    "name": "FPP MCP",
+    "author": "kylecannon",
+    "description": "Lets an AI assistant on your network read this player's status, playlists and schedule, and, with FPP's UI password or a token you set, run shows and change them.",
+    "homeURL": "https://github.com/kylecannon/alcon-player-mcp-plugin",
+    "srcURL": "https://github.com/kylecannon/alcon-player-mcp-plugin.git",
+    "bugURL": "https://github.com/kylecannon/alcon-player-mcp-plugin/issues",
+    "allowUpdates": 1,
+    "privacy": {
+        "summary": "Runs on this device only. It answers AI agents on your network that ask about this player or tell it what to play.",
+        "sends": [],
+        "collects": [
+            {
+                "what": "copies of your playlists and schedule from before a change",
+                "about": "operator",
+                "keptDays": null,
+                "canDelete": false,
+                "where": "plugindata/fpp-mcp/"
+            }
+        ],
+        "sensors": [],
+        "remoteAccess": "none",
+        "systemChanges": [
+            {
+                "kind": "service",
+                "what": "runs a small server in the background that only this device can reach, while fppd runs"
+            },
+            {
+                "kind": "core-settings",
+                "what": "changes playlists, the schedule, the volume and test mode when an agent asks it to"
+            }
+        ],
+        "closedCode": false,
+        "other": "Its address on FPP's web server, /api/plugin/fpp-mcp/mcp, can start and stop shows, change playlists and the schedule, run FPP commands, restart fppd and reboot this player. With FPP's UI password on, every request from your network needs it. With it off, anyone on your network can read through it, and a change needs the token from the plugin's settings page. Without a UI password FPP itself also lets anyone on your network read or replace that token, so turn the password on to keep people out."
+    },
+    "versions": [
+        {
+            "minFPPVersion": "10.0",
+            "maxFPPVersion": "0",
+            "branch": "main",
+            "sha": "",
+            "platforms": ["Raspberry Pi", "Debian"]
+        }
+    ]
+}

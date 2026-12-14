@@ -1,0 +1,32 @@
+[
+  {
+    "enabled": 1,
+    "playlist": "Grand Finale",
+    "day": 7,
+    "startTime": "18:00:00",
+    "startTimeOffset": 0,
+    "endTime": "21:00:00",
+    "endTimeOffset": 0,
+    "repeat": 0,
+    "startDate": "2026-12-12",
+    "startDateOffset": 0,
+    "endDate": "2026-12-13",
+    "endDateOffset": 0,
+    "stopType": 0
+  },
+  {
+    "enabled": 1,
+    "playlist": "Upbeat Christmas",
+    "day": 7,
+    "startTime": "16:43:00",
+    "startTimeOffset": 0,
+    "endTime": "23:00:00",
+    "endTimeOffset": 0,
+    "repeat": 1,
+    "startDate": "2026-12-01",
+    "startDateOffset": 0,
+    "endDate": "2026-12-31",
+    "endDateOffset": 0,
+    "stopType": 2
+  }
+]

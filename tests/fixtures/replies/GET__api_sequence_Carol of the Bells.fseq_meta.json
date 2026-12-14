@@ -1,0 +1,25 @@
+{
+  "Name": "Carol of the Bells.fseq",
+  "Version": "2.0",
+  "ID": "1553194098754908",
+  "StepTime": 25,
+  "NumFrames": 7360,
+  "MaxChannel": 7700,
+  "ChannelCount": 7700,
+  "variableHeaders": {
+    "mf": "/Users/demo/Music/Lindsey Stirling - Carol of the Bells.mp3",
+    "sp": "xLights 2026.12"
+  },
+  "Ranges": [
+    {
+      "Start": 0,
+      "Length": 4000
+    },
+    {
+      "Start": 5000,
+      "Length": 2701
+    }
+  ],
+  "CompressionType": 1,
+  "CompressionTypeString": "zstd"
+}

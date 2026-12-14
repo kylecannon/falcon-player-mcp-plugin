@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Grand Finale",
+    "description": "",
+    "valid": true,
+    "messages": [],
+    "issues": [],
+    "total_duration": 270,
+    "total_items": 1,
+    "version": 4,
+    "leadIn_items": 0,
+    "mainPlaylist_items": 1,
+    "leadOut_items": 0
+  },
+  {
+    "name": "Upbeat Christmas",
+    "description": "Weeknights",
+    "valid": false,
+    "messages": [
+      "Main Playlist #3: Media 'Missing Song.mp3' not found"
+    ],
+    "issues": [
+      {
+        "section": "mainPlaylist",
+        "index": 2,
+        "message": "Media 'Missing Song.mp3' not found"
+      }
+    ],
+    "total_duration": 532.5,
+    "total_items": 4,
+    "version": 4,
+    "leadIn_items": 0,
+    "mainPlaylist_items": 4,
+    "leadOut_items": 0
+  }
+]

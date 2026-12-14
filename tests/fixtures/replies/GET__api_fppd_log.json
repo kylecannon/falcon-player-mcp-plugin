@@ -1,0 +1,13 @@
+{
+  "Status": "OK",
+  "respCode": 200,
+  "Message": "",
+  "log": {
+    "Channel": "warn",
+    "Command": "warn",
+    "Control": "warn",
+    "HTTP": "warn",
+    "Schedule": "debug",
+    "Sync": "warn"
+  }
+}

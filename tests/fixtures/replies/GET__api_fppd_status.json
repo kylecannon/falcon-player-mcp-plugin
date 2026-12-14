@@ -1,0 +1,56 @@
+{
+  "fppd": "running",
+  "status": 1,
+  "status_name": "playing",
+  "mode": 2,
+  "mode_name": "player",
+  "current_playlist": {
+    "playlist": "Upbeat Christmas",
+    "type": "playlist",
+    "index": "3",
+    "count": "9",
+    "description": "",
+    "generated": false
+  },
+  "current_sequence": "Lindsey Stirling - Carol of the Bells.fseq",
+  "current_song": "Carol of the Bells.mp3",
+  "seconds_played": "42",
+  "seconds_remaining": "124",
+  "time_elapsed": "00:42",
+  "time_remaining": "02:04",
+  "next_playlist": {
+    "playlist": "Upbeat Christmas",
+    "start_time": "Today @ 04:43 PM"
+  },
+  "scheduler": {
+    "enabled": 1,
+    "nextPlaylist": {
+      "playlistName": "Upbeat Christmas",
+      "scheduledStartTime": 1796000000,
+      "scheduledStartTimeStr": "Fri Dec 11 @ 04:43 PM - (Everyday)"
+    }
+  },
+  "volume": 70,
+  "uptimeTotalSeconds": 183600,
+  "uptimeStr": "2 days, 3 hours, 0 minutes, 0 seconds",
+  "warnings": [],
+  "MQTT": {
+    "configured": false,
+    "connected": false
+  },
+  "sensors": [
+    {
+      "label": "CPU Temp",
+      "value": 48.2,
+      "valueType": "Temperature",
+      "postfix": "C"
+    }
+  ],
+  "bridging": false,
+  "multisync": true,
+  "version": "10.4",
+  "branch": "v10.4",
+  "platform": "Raspberry Pi",
+  "host_name": "FPP",
+  "uptime": "2 days"
+}

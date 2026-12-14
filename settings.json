@@ -1,0 +1,22 @@
+{
+    "settings": {
+        "McpToken": {
+            "name": "McpToken",
+            "description": "Token for changes",
+            "tip": "An agent that sends this token in the X-FPP-MCP-Token header may change things while FPP's UI password is off. Leave it empty to allow reading only. 16 to 64 letters, digits, - or _; \"openssl rand -hex 24\" makes a good one.",
+            "type": "password",
+            "size": 40,
+            "maxlength": 64,
+            "regex": "^([A-Za-z0-9_-]{16,64})?$",
+            "regexDesc": "16 to 64 letters, digits, - or _, or empty",
+            "restart": 0,
+            "reboot": 0
+        }
+    },
+    "settingGroups": {
+        "fppMcp": {
+            "description": "Access",
+            "settings": ["McpToken"]
+        }
+    }
+}

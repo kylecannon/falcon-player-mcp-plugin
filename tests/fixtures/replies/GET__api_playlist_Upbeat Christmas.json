@@ -1,0 +1,55 @@
+{
+  "name": "Upbeat Christmas",
+  "desc": "Weeknights",
+  "version": 4,
+  "repeat": 1,
+  "loopCount": 0,
+  "random": 0,
+  "empty": false,
+  "globalPauseBetweenSequencesMS": 2000,
+  "playlistInfo": {
+    "leadIn_items": 0,
+    "leadIn_duration": 0,
+    "mainPlaylist_items": 4,
+    "mainPlaylist_duration": 532.5,
+    "leadOut_items": 0,
+    "leadOut_duration": 0,
+    "total_items": 4,
+    "total_duration": 532.5
+  },
+  "leadIn": [],
+  "mainPlaylist": [
+    {
+      "type": "both",
+      "enabled": 1,
+      "playOnce": 0,
+      "sequenceName": "Carol of the Bells.fseq",
+      "mediaName": "Carol of the Bells.mp3",
+      "videoOut": "--Default--",
+      "duration": 184.0
+    },
+    {
+      "type": "pause",
+      "enabled": 1,
+      "playOnce": 0,
+      "duration": 8
+    },
+    {
+      "type": "both",
+      "enabled": 1,
+      "playOnce": 0,
+      "sequenceName": "Grand Finale.fseq",
+      "mediaName": "Missing Song.mp3",
+      "videoOut": "--Default--",
+      "duration": 330.5
+    },
+    {
+      "type": "sequence",
+      "enabled": 0,
+      "playOnce": 0,
+      "sequenceName": "Carol of the Bells.fseq",
+      "duration": 10
+    }
+  ],
+  "leadOut": []
+}

@@ -1,0 +1,12 @@
+{
+  "HostName": "FPP",
+  "Platform": "Raspberry Pi",
+  "Variant": "Pi 5",
+  "Mode": "player",
+  "Version": "10.4",
+  "Branch": "v10.4",
+  "channelRanges": "0-7700",
+  "majorVersion": 10,
+  "minorVersion": 4,
+  "multisync": true
+}

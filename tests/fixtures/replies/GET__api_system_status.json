@@ -1,0 +1,98 @@
+{
+  "fppd": "running",
+  "status": 1,
+  "status_name": "playing",
+  "mode": 2,
+  "mode_name": "player",
+  "current_playlist": {
+    "playlist": "Upbeat Christmas",
+    "type": "playlist",
+    "index": "3",
+    "count": "9",
+    "description": "",
+    "generated": false
+  },
+  "current_sequence": "Lindsey Stirling - Carol of the Bells.fseq",
+  "current_song": "Carol of the Bells.mp3",
+  "seconds_played": "42",
+  "seconds_remaining": "124",
+  "time_elapsed": "00:42",
+  "time_remaining": "02:04",
+  "next_playlist": {
+    "playlist": "Upbeat Christmas",
+    "start_time": "Today @ 04:43 PM"
+  },
+  "scheduler": {
+    "enabled": 1,
+    "nextPlaylist": {
+      "playlistName": "Upbeat Christmas",
+      "scheduledStartTime": 1796000000,
+      "scheduledStartTimeStr": "Fri Dec 11 @ 04:43 PM - (Everyday)"
+    }
+  },
+  "volume": 70,
+  "uptimeTotalSeconds": 183600,
+  "uptimeStr": "2 days, 3 hours, 0 minutes, 0 seconds",
+  "warnings": [
+    "Low disk space on media partition"
+  ],
+  "MQTT": {
+    "configured": false,
+    "connected": false
+  },
+  "sensors": [
+    {
+      "label": "CPU Temp",
+      "prefix": "",
+      "postfix": "C",
+      "value": 48.2,
+      "valueType": "Temperature",
+      "formatted": "48.2C"
+    }
+  ],
+  "bridging": false,
+  "multisync": true,
+  "version": "10.4",
+  "branch": "v10.4",
+  "platform": "Raspberry Pi",
+  "host_name": "FPP",
+  "uptime": "2 days",
+  "warningInfo": [
+    {
+      "message": "Low disk space on media partition",
+      "id": 3
+    }
+  ],
+  "wifi": [],
+  "interfaces": [],
+  "rebootFlag": 0,
+  "restartFlag": 0,
+  "bootDelayActive": 0,
+  "fppdRestartBlocked": {
+    "blocked": false
+  },
+  "advancedView": {
+    "HostName": "FPP",
+    "Platform": "Raspberry Pi",
+    "Variant": "Pi 5",
+    "Mode": "player",
+    "Version": "10.4",
+    "Branch": "v10.4",
+    "Utilization": {
+      "CPU": 12.5,
+      "Memory": 31.2,
+      "Uptime": "2 days",
+      "Disk": {
+        "Media": {
+          "Free": 2000000000,
+          "Total": 32000000000
+        },
+        "Root": {
+          "Free": 9000000000,
+          "Total": 16000000000
+        }
+      }
+    },
+    "Kernel": "6.12.25-v8+"
+  }
+}

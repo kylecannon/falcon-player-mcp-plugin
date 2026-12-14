@@ -1,0 +1,31 @@
+{
+  "name": "Grand Finale",
+  "desc": "",
+  "version": 4,
+  "repeat": 0,
+  "loopCount": 0,
+  "random": 0,
+  "empty": false,
+  "globalPauseBetweenSequencesMS": 0,
+  "playlistInfo": {
+    "leadIn_items": 0,
+    "leadIn_duration": 0,
+    "mainPlaylist_items": 1,
+    "mainPlaylist_duration": 270,
+    "leadOut_items": 0,
+    "leadOut_duration": 0,
+    "total_items": 1,
+    "total_duration": 270
+  },
+  "mainPlaylist": [
+    {
+      "type": "both",
+      "enabled": 1,
+      "playOnce": 0,
+      "sequenceName": "Grand Finale.fseq",
+      "mediaName": "Grand Finale.mp3",
+      "videoOut": "--Default--",
+      "duration": 270
+    }
+  ]
+}

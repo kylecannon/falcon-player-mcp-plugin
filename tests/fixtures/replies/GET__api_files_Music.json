@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "files": [
+    {
+      "name": "Carol of the Bells.mp3",
+      "mtime": "12/09/26  07:46 PM",
+      "sizeBytes": 4200000,
+      "sizeHuman": "4.01MB",
+      "playtimeSeconds": "03m:04s"
+    },
+    {
+      "name": "Grand Finale.mp3",
+      "mtime": "12/10/26  11:04 AM",
+      "sizeBytes": 5100000,
+      "sizeHuman": "4.86MB",
+      "playtimeSeconds": "04m:30s"
+    },
+    {
+      "name": "Unprobed.mp3",
+      "mtime": "12/10/26  11:04 AM",
+      "sizeBytes": 100,
+      "sizeHuman": "100B",
+      "playtimeSeconds": null
+    }
+  ]
+}

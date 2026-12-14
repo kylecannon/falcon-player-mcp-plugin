@@ -1,0 +1,5 @@
+2026-12-11 15:00:01.120 fppd(1234) [Schedule] Scheduler.cpp:812: Starting playlist Upbeat Christmas
+2026-12-11 15:00:02.004 fppd(1234) [Player] Playlist.cpp:301: Playlist starting: Upbeat Christmas
+2026-12-11 15:10:30.551 fppd(1236) [HTTP] httpAPI.cpp:1503: API - Error unknown GET request: nonsense
+2026-12-11 15:20:00.000 fppd(1234) [Sync] MultiSync.cpp:240: MultiSync: no remotes configured
+2026-12-11 15:25:41.870 fppd(1234) [Warn] Warnings.cpp:77: Low disk space on media partition
